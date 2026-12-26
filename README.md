@@ -1,2 +1,2 @@
 # vertice-descargas
-Descargador relase de vertice
+Descargador de Vértice
